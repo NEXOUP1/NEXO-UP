@@ -5,7 +5,7 @@ window.NEXO_CONFIG = {
   // Número do WhatsApp com DDI + DDD + número, só dígitos. Ex.: "5551999999999".
   // Enquanto estiver vazio, todos os botões levam para o direct do Instagram
   // e o ícone de WhatsApp do rodapé fica escondido.
-  whatsappNumber: "51 998424483",
+  whatsappNumber: "51 99842-4483",
 
   // Perfil do Instagram (sem @)
   instagram: "nexoup.digital",
