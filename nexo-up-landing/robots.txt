@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexoup1.github.io/nexo-up/sitemap.xml
